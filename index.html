@@ -17,13 +17,13 @@
   <meta property="og:url" content="https://itabiraeregiao.com.br/">
   <meta property="og:site_name" content="Itabira e Região">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:image" content="https://itabiraeregiao.com.br/img/og-itabiraeregiao.png?aebc3a512f09">
+  <meta property="og:image" content="https://itabiraeregiao.com.br/img/og-itabiraeregiao.png?726ca644c7cd">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Notícias de Itabira e Região: Polícia, Política e Mais">
   <meta name="twitter:description" content="Notícias de Itabira e região atualizadas: polícia, política, empregos, esporte e mais. Manchetes dos principais portais locais num só lugar. Confira agora.">
-  <meta name="twitter:image" content="https://itabiraeregiao.com.br/img/og-itabiraeregiao.png?aebc3a512f09">
+  <meta name="twitter:image" content="https://itabiraeregiao.com.br/img/og-itabiraeregiao.png?726ca644c7cd">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,14 +39,15 @@
       "url": "https://itabiraeregiao.com.br/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://itabiraeregiao.com.br/img/og-itabiraeregiao.png?aebc3a512f09",
+        "url": "https://itabiraeregiao.com.br/img/og-itabiraeregiao.png?726ca644c7cd",
         "width": 1200,
         "height": 630
       }
     }
   }
   </script>
-  <link rel="stylesheet" href="/css/main.css?aebc3a512f09">
+  <link rel="stylesheet" href="/css/main.css?726ca644c7cd">
+  <link rel="stylesheet" href="/css/site.css?726ca644c7cd">
 </head>
 <body class="page-public">
 <header class="app-header">
@@ -56,7 +57,9 @@
       <span class="brand-sub">Notícias de Itabira e Região</span>
     </a>
     <nav class="primary-nav" aria-label="Principal">
-      <a href="/">Início</a>
+      <a href="/" aria-current="page">Início</a>
+      <a href="/vagas">Vagas</a>
+      <a href="/agenda">Agenda</a>
       <a href="/sobre">Sobre</a>
       <a href="/contato">Contato</a>
     </nav>
@@ -64,7 +67,49 @@
 </header>
 <main class="main-content">
 <h1 class="sr-only">Notícias de Itabira e Região</h1>
+<nav class="categorias" aria-label="Categorias">
+  <a href="/" aria-current="page">Início</a>
+  <a href="/todas">Todas</a>
+  <a href="/categoria/cidade">Cidade</a>
+  <a href="/categoria/policia">Polícia</a>
+  <a href="/categoria/politica">Política</a>
+  <a href="/categoria/economia">Economia</a>
+  <a href="/categoria/saude">Saúde</a>
+  <a href="/categoria/educacao">Educação</a>
+  <a href="/categoria/esporte">Esporte</a>
+  <a href="/categoria/cultura">Cultura</a>
+  <a href="/categoria/meio-ambiente">Meio ambiente</a>
+  <a href="/categoria/tecnologia">Tecnologia</a>
+  <a href="/categoria/mundo">Mundo</a>
+  <a href="/categoria/servicos">Serviços</a>
+  <a href="/categoria/geral">Geral</a>
+</nav>
 <div class="feed-toolbar">
+  <form class="filtro-cidade" method="get" action="/">
+    <span class="view-modes-label" id="rotulo-cidades">Cidades:</span>
+    <details class="cidades">
+      <summary aria-describedby="rotulo-cidades">Todas</summary>
+      <div class="cidades-painel">
+        <label class="cidades-todas"><input type="checkbox" data-todas checked> Todas as cidades</label>
+        <div class="cidades-lista">
+          <label><input type="checkbox" name="cidade" value="itabira"> Itabira</label>
+          <label><input type="checkbox" name="cidade" value="joao-monlevade"> João Monlevade</label>
+          <label><input type="checkbox" name="cidade" value="sao-goncalo-do-rio-abaixo"> São Gonçalo do Rio Abaixo</label>
+          <label><input type="checkbox" name="cidade" value="barao-de-cocais"> Barão de Cocais</label>
+          <label><input type="checkbox" name="cidade" value="santa-barbara"> Santa Bárbara</label>
+          <label><input type="checkbox" name="cidade" value="santa-maria-de-itabira"> Santa Maria de Itabira</label>
+          <label><input type="checkbox" name="cidade" value="nova-era"> Nova Era</label>
+          <label><input type="checkbox" name="cidade" value="bela-vista-de-minas"> Bela Vista de Minas</label>
+          <label><input type="checkbox" name="cidade" value="rio-piracicaba"> Rio Piracicaba</label>
+          <label><input type="checkbox" name="cidade" value="catas-altas"> Catas Altas</label>
+          <label><input type="checkbox" name="cidade" value="itambe-do-mato-dentro"> Itambé do Mato Dentro</label>
+          <label><input type="checkbox" name="cidade" value="ipatinga"> Ipatinga</label>
+          <label><input type="checkbox" name="cidade" value="belo-horizonte"> Belo Horizonte</label>
+        </div>
+        <button type="submit" class="btn-primary">Mostrar</button>
+      </div>
+    </details>
+  </form>
 <nav class="view-modes" aria-label="Modo de visualização">
   <span class="view-modes-label">Visualização:</span>
   <div class="view-modes-group" role="group">
@@ -114,451 +159,166 @@
   </button>
 </nav>
 </div>
-  <section class="cards-grid " aria-label="Notícias agregadas">
+<section class="destaques" aria-labelledby="destaques-titulo">
+  <h2 id="destaques-titulo" class="titulo-secao">Mais noticiadas hoje</h2>
+  <div class="cards-grid grade-noticias">
 <article class="card">
-  <a class="card-link" href="/noticia/60025-relatos-de-afastamento-por-saude-mental-crescem-34-em-dois-anos-e-acendem" target="_blank" rel="noopener noreferrer external">
+  <a class="card-link" href="/noticia/60037-pm-realiza-manobra-de-desengasgo-e-salva-recem-nascida-de-sete-dias-em-jequeri" target="_blank" rel="noopener noreferrer external">
     <div class="card-thumb">
-      <img src="https://portaldomediopiracicaba.com.br/wp-content/uploads/2026/12/IMG_20261230_211425.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
+      <img src="https://asnoticiasonline.com.br/wp-content/uploads/2026/12/0bab3898-e5db-4be9-b1ea-c38cbe170378.jpg" data-reservas="[&#34;https://atilalemos.com.br/wp-content/uploads/2026/12/ver-2026-12-30-010.jpg&#34;, &#34;https://portaldomediopiracicaba.com.br/wp-content/uploads/2026/12/IMG-20261230-WA0795-768x1024.jpg&#34;, &#34;https://redereporter.com/wp-content/uploads/2026/12/9bfd4e91-92bf-4bbb-a7ff-9c5b9d124ef8-225x300.jpg&#34;]" alt="" loading="lazy" referrerpolicy="no-referrer">
     </div>
-    <div class="card-body">
-      <h2 class="card-title">Relatos de afastamento por saúde mental crescem 34% em dois anos e acendem alerta para empresas</h2>
-      <p class="card-snippet">Pesquisa da Serasa Experian mostra avanço dos afastamentos e dificuldade de diálogo nas organizações Foto: DC Studio/ Freepik. A saúde O post Relatos de afastamento por saúde mental crescem 34% em…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Portal do Médio Piracicaba</span>
-        <time class="card-tempo" data-publicada="2026-12-31T00:16:40+00:00">
-          31/12/2026 00:16
-        </time>
-      </div>
-    </div>
+    <h3 class="card-title">PM realiza manobra de desengasgo e salva recém-nascida de sete dias em Jequeri</h3>
+    <p class="card-snippet">JEQUERI(MG)- Uma recém-nascida de apenas sete dias de vida recebeu atendimento de emergência de policiais militares na manhã desta quarta-feira, 30 de dezmbro de 2026, em Jequeri, na Zona da Mata…</p>
   </a>
-  <a class="card-fonte-link" href="/fonte/portal-medio-piracicaba">Mais do Portal do Médio Piracicaba</a>
+  <div class="card-rodape">
+    <a class="card-fonte" href="/fonte/as-noticias-online" title="Mais notícias do AS Notícias Online">AS Notícias Online</a>
+<time class="card-tempo" data-publicada="2026-12-31T01:36:58+00:00">31/12/2026 01:36</time>
+    <a class="card-tag" href="/categoria/policia">Polícia</a>
+  </div>
+  <p class="card-outras">Também em <a href="/noticia/59947-militar-salva-recem-nascida-de-7-dias-apos-engasgo" target="_blank" rel="noopener noreferrer external" title="Militar salva recém-nascida de 7 dias após engasgo">Atila Lemos</a>, <a href="/noticia/59985-policia-militar-salva-recem-nascida-de-7-dias-apos-engasgamento-em-jequeri" target="_blank" rel="noopener noreferrer external" title="POLÍCIA MILITAR SALVA RECÉM-NASCIDA DE 7 DIAS APÓS ENGASGAMENTO EM JEQUERI">Portal do Médio Piracicaba</a> e <a href="/noticia/60029-policia-militar-salva-recem-nascida-de-7-dias-apos-engasgamento-em-jequeri" target="_blank" rel="noopener noreferrer external" title="POLÍCIA MILITAR SALVA RECÉM-NASCIDA DE 7 DIAS APÓS ENGASGAMENTO EM JEQUERI">Rede Repórter</a></p>
+</article>
+  </div>
+</section>
+<a class="btn-primary botao-todas" href="/todas">Ver todas as notícias</a>
+<h2 id="lista" class="titulo-secao">Mais acessadas da semana</h2>
+<div class="feed-com-lateral">
+  <section class="cards-grid grade-noticias" aria-labelledby="lista">
+<article class="card">
+  <a class="card-link" href="/noticia/58421-policia-militar-realiza-operacao-especial-para-impedir-rolezinho-de-natal-em" target="_blank" rel="noopener noreferrer external">
+    <div class="card-thumb">
+      <img src="https://rkio.com.br/midia/2026/12/whatsapp-image-2026-12-24-at-15-48-08-8ff47f-1200x630.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
+    </div>
+    <h3 class="card-title">POLÍCIA MILITAR REALIZA OPERAÇÃO ESPECIAL PARA IMPEDIR ROLEZINHO DE NATAL EM ITABIRA</h3>
+    <p class="card-snippet">A Polícia Militar de Minas Gerais, por meio do 26º Batalhão, realiza uma operação especial em Itabira com o objetivo de inibir e impedir a realização do chamado “Rolezinho de Natal”, encontro de…</p>
+  </a>
+  <div class="card-rodape">
+    <a class="card-fonte" href="/fonte/rkio" title="Mais notícias do RKIO">RKIO</a>
+<time class="card-tempo" data-publicada="2026-12-24T19:07:00+00:00">24/12/2026 19:07</time>
+  </div>
 </article>
 <article class="card">
-  <a class="card-link" href="/noticia/60023-pm-de-meio-ambiente-realiza-operacao-em-ferros-e-carmesia-e-apreende" target="_blank" rel="noopener noreferrer external">
+  <a class="card-link" href="/noticia/59704-feira-dos-produtores-rurais-de-itabira-tem-programacao-desta-quarta-feira-30" target="_blank" rel="noopener noreferrer external">
     <div class="card-thumb">
-      <img src="https://asnoticiasonline.com.br/wp-content/uploads/2026/12/f0f61b1d-eb57-4b0b-b06a-a2f4cf0c53a7.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
+      <img src="https://cdn.defatoonline.com.br/wp-content/uploads/2021/05/FEIRA-LIVRE-Foto-Euclides-Eder-e1629577788173.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer">
     </div>
-    <div class="card-body">
-      <h2 class="card-title">PM de Meio Ambiente realiza operação em Ferros e Carmésia e apreende escavadeira e 16 metros cúbicos de lenha nativa</h2>
-      <p class="card-snippet">FERROS/CARMÉSIA(MG)- Militares do 2º Pelotão de Polícia Militar de Meio Ambiente, vinculado ao 6º Grupamento de Itabira, realizaram, entre os dias 28 e 30 de dezembro de 2026, uma operação nos…</p>
-      <div class="card-meta">
-        <span class="card-fonte">AS Notícias Online</span>
-        <time class="card-tempo" data-publicada="2026-12-31T00:08:22+00:00">
-          31/12/2026 00:08
-        </time>
-      </div>
-    </div>
+    <h3 class="card-title">Feira dos Produtores Rurais de Itabira tem programação desta quarta-feira (30) cancelada</h3>
+    <p class="card-snippet">A Feira dos Produtores Rurais de Itabira, que seria realizada nesta quarta-feira (30), foi cancelada em razão do recesso de fim de ano. [links] De acordo com a Prefeitura de Itabira e a Associação…</p>
   </a>
-  <a class="card-fonte-link" href="/fonte/as-noticias-online">Mais do AS Notícias Online</a>
+  <div class="card-rodape">
+    <a class="card-fonte" href="/fonte/de-fato-online" title="Mais notícias do De Fato Online">De Fato Online</a>
+<time class="card-tempo" data-publicada="2026-12-29T22:00:44+00:00">29/12/2026 22:00</time>
+  </div>
 </article>
 <article class="card">
-  <a class="card-link" href="/noticia/60026-lula-anuncia-mais-21-ministros-e-confirma-os-41-nomes-do-novo-governo-confira-a" target="_blank" rel="noopener noreferrer external">
+  <a class="card-link" href="/noticia/58945-bombeiros-localizam-corpo-de-homem-que-se-afogou-no-rio-paranaiba-na-regiao-de" target="_blank" rel="noopener noreferrer external">
     <div class="card-thumb">
-      <img src="https://itabiraonline.com.br/wp-content/uploads/2024/12/pin9170.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
+      <img src="https://portaldomediopiracicaba.com.br/wp-content/uploads/2026/12/IMG-20261227-WA0164.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
     </div>
-    <div class="card-body">
-      <h2 class="card-title">Lula anuncia mais 21 ministros e confirma os 41 nomes do novo governo; confira a lista completa</h2>
-      <p class="card-snippet">O presidente Luiz Inácio Lula da Silva anunciou, nesta quarta-feira (30), mais 21 nomes para compor o gabinete ministerial de seu quarto mandato, que começa em janeiro de 2027. Com as novas…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Itabira Online</span>
-        <time class="card-tempo" data-publicada="2026-12-31T00:06:45+00:00">
-          31/12/2026 00:06
-        </time>
-      </div>
-    </div>
+    <h3 class="card-title">BOMBEIROS LOCALIZAM CORPO DE HOMEM QUE SE AFOGOU NO RIO PARANAÍBA, NA REGIÃO DE JACUBA</h3>
+    <p class="card-snippet">A 2ª Companhia de Bombeiros Militar de Araguari foi acionada às 10h deste sábado (26) para atender a uma ocorrência O post BOMBEIROS LOCALIZAM CORPO DE HOMEM QUE SE AFOGOU NO RIO PARANAÍBA, NA…</p>
   </a>
-  <a class="card-fonte-link" href="/fonte/itabira-online">Mais do Itabira Online</a>
+  <div class="card-rodape">
+    <a class="card-fonte" href="/fonte/portal-medio-piracicaba" title="Mais notícias do Portal do Médio Piracicaba">Portal do Médio Piracicaba</a>
+<time class="card-tempo" data-publicada="2026-12-27T20:52:52+00:00">27/12/2026 20:52</time>
+  </div>
 </article>
 <article class="card">
-  <a class="card-link" href="/noticia/60021-investigacao-de-fraudes-em-financiamentos-termina-com-apreensao-de-seis-veiculos" target="_blank" rel="noopener noreferrer external">
+  <a class="card-link" href="/noticia/58741-motorista-fica-preso-em-cabine-apos-carreta-cair-em-ribanceira-na-mgc-120" target="_blank" rel="noopener noreferrer external">
     <div class="card-thumb">
-      <img src="https://www.policiacivil.mg.gov.br/uploads/Image/2026/dezembro/pcmg_bocaiuva_29.12(1).jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
+      <img src="https://cdn.defatoonline.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-14.03.14-1-e1798305425738.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer">
     </div>
-    <div class="card-body">
-      <h2 class="card-title">Investigação de fraudes em financiamentos termina com apreensão de seis veículos</h2>
-      <p class="card-snippet">Por ASCOM-PCMG Divulgação/PCMG A apreensão de seis veículos, além de aparelhos eletrônicos e documentos, marcou uma operação da Polícia Civil O post Investigação de fraudes em financiamentos termina…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Portal do Médio Piracicaba</span>
-        <time class="card-tempo" data-publicada="2026-12-31T00:00:53+00:00">
-          31/12/2026 00:00
-        </time>
-      </div>
-    </div>
+    <h3 class="card-title">Motorista fica preso em cabine após carreta cair em ribanceira na MGC-120; resgate durou duas horas</h3>
+    <p class="card-snippet">Um grave acidente na MGC-120, entre Itabira e Nova Era, mobilizou equipes do Serviço de Atendimento Móvel de Urgência (Samu), do Corpo de Bombeiros Militar de Minas Gerais (CBMMG) — com apoio do…</p>
   </a>
-  <a class="card-fonte-link" href="/fonte/portal-medio-piracicaba">Mais do Portal do Médio Piracicaba</a>
+  <div class="card-rodape">
+    <a class="card-fonte" href="/fonte/de-fato-online" title="Mais notícias do De Fato Online">De Fato Online</a>
+<time class="card-tempo" data-publicada="2026-12-26T17:36:38+00:00">26/12/2026 17:36</time>
+  </div>
 </article>
 <article class="card">
-  <a class="card-link" href="/noticia/60022-quedas-de-energia-temporais-e-furto-de-cabos-afetaram-o-abastecimento-de-agua" target="_blank" rel="noopener noreferrer external">
+  <a class="card-link" href="/noticia/58744-monlevadense-foi-encontrado-morto-em-sao-goncalo-do-rio-abaixo-ocorrencia-em" target="_blank" rel="noopener noreferrer external">
     <div class="card-thumb">
-      <img src="https://tribunaitabira.com.br/wp-content/uploads/2026/12/quedas-de-energia-temporais-e-furto-de-cabos-afetaram-o-abastecimento-de-agua-em-itabira-em-dezembro-tribuna-itabira-100x100.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
+      <img src="https://portaldomediopiracicaba.com.br/wp-content/uploads/2026/12/IMG-20261226-WA0071.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
     </div>
-    <div class="card-body">
-      <h2 class="card-title">Quedas de energia, temporais e furto de cabos afetaram o abastecimento de água em Itabira em dezembro</h2>
-      <p class="card-snippet">Entenda o que causou os problemas no abastecimento de água em Itabira e Ipoema em dezembro e veja dicas de economia e contato do Saae.</p>
-      <div class="card-meta">
-        <span class="card-fonte">Tribuna de Itabira</span>
-        <time class="card-tempo" data-publicada="2026-12-31T00:00:20+00:00">
-          31/12/2026 00:00
-        </time>
-      </div>
-    </div>
+    <h3 class="card-title">Monlevadense foi encontrado morto em São Gonçalo do Rio Abaixo (ocorrência em andamento)</h3>
+    <p class="card-snippet">São Gonçalo do Rio Abaixo/João Monlevade MG, sábado 26 de dezembro de 2026. Um homem de pré nome André foi O post Monlevadense foi encontrado morto em São Gonçalo do Rio Abaixo (ocorrência em…</p>
   </a>
-  <a class="card-fonte-link" href="/fonte/tribuna-itabira">Mais do Tribuna de Itabira</a>
+  <div class="card-rodape">
+    <a class="card-fonte" href="/fonte/portal-medio-piracicaba" title="Mais notícias do Portal do Médio Piracicaba">Portal do Médio Piracicaba</a>
+<time class="card-tempo" data-publicada="2026-12-26T17:31:28+00:00">26/12/2026 17:31</time>
+  </div>
 </article>
 <article class="card">
-  <a class="card-link" href="/noticia/60020-prf-inicia-operacao-ano-novo-nesta-quinta-feira-nas-rodovias-federais" target="_blank" rel="noopener noreferrer external">
+  <a class="card-link" href="/noticia/58597-idoso-morre-atropelado-por-motociclista-que-fazia-grau-em-bh" target="_blank" rel="noopener noreferrer external">
     <div class="card-thumb">
-      <img src="https://cdn.defatoonline.com.br/wp-content/uploads/2026/12/e1be976d-9fc6-4526-85bb-61d906611a13_0.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
+      <img src="https://redereporter.com/wp-content/uploads/2026/12/Capa-materia-Portal-Itatiaia-2026-12-25T154451.921-300x200.webp" alt="" loading="lazy" referrerpolicy="no-referrer">
     </div>
-    <div class="card-body">
-      <h2 class="card-title">PRF inicia Operação Ano Novo nesta quinta-feira nas rodovias federais</h2>
-      <p class="card-snippet">A Polícia Rodoviária Federal ( PRF ) começa às 0h desta quinta-feira (31) a Operação Ano Novo 2026 nas rodovias federais. A fiscalização irá até as 23h59 do próximo domingo (3) para garantir a…</p>
-      <div class="card-meta">
-        <span class="card-fonte">De Fato Online</span>
-        <time class="card-tempo" data-publicada="2026-12-31T00:00:03+00:00">
-          31/12/2026 00:00
-        </time>
-      </div>
-    </div>
+    <h3 class="card-title">Idoso morre atropelado por motociclista que fazia ‘grau’ em BH</h3>
+    <p class="card-snippet">Um idoso morreu nessa quinta-feira (24) após ser atropelado por um motociclista que fazia uma manobra conhecida como “grau”. O caso aconteceu na Rua Doutor David Rabelo, no bairro Jardim São José…</p>
   </a>
-  <a class="card-fonte-link" href="/fonte/de-fato-online">Mais do De Fato Online</a>
+  <div class="card-rodape">
+    <a class="card-fonte" href="/fonte/rede-reporter" title="Mais notícias do Rede Repórter">Rede Repórter</a>
+<time class="card-tempo" data-publicada="2026-12-25T21:16:35+00:00">25/12/2026 21:16</time>
+  </div>
 </article>
 <article class="card">
-  <a class="card-link" href="/noticia/60018-itabirito-homem-tenta-furtar-r-556-em-contrafile-e-outros-itens-no-farid-mas-e" target="_blank" rel="noopener noreferrer external">
+  <a class="card-link" href="/noticia/58441-chef-propoe-ceia-de-natal-com-ingredientes-da-culinaria-mineira-confira-receitas" target="_blank" rel="noopener noreferrer external">
     <div class="card-thumb">
-      <img src="https://radargeral.com.br/wp-content/uploads/2026/12/download-1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
+      <img src="https://cdn.defatoonline.com.br/wp-content/uploads/2026/12/ceia-mineira-de-natal1.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">
     </div>
-    <div class="card-body">
-      <h2 class="card-title">Itabirito: homem tenta furtar R$ 556 em contrafilé e outros itens no Farid, mas é pego por segurança</h2>
-      <p class="card-snippet">Um homem (de 35 anos), nascido na cidade de Esmeraldas, foi conduzido à delegacia pela Guarda Civil Municipal (GCM), na manhã desta quarta (30/12), após tentar cometer furto no Supermercado Farid…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Radar Geral</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:44:20+00:00">
-          30/12/2026 23:44
-        </time>
-      </div>
-    </div>
+    <h3 class="card-title">Chef propõe ceia de Natal com ingredientes da culinária mineira; confira receitas</h3>
+    <p class="card-snippet">Imagine uma ceia de Natal com pão de queijo recheado com compota de jabuticaba, lombo suíno com bacon e frutas, salada preparada com hortaliças da agricultura familiar, azeites produzidos na Serra…</p>
   </a>
-  <a class="card-fonte-link" href="/fonte/radar-geral">Mais do Radar Geral</a>
+  <div class="card-rodape">
+    <a class="card-fonte" href="/fonte/de-fato-online" title="Mais notícias do De Fato Online">De Fato Online</a>
+<time class="card-tempo" data-publicada="2026-12-24T21:00:27+00:00">24/12/2026 21:00</time>
+  </div>
 </article>
 <article class="card">
-  <a class="card-link" href="/noticia/60017-tragedia-padrasto-salva-a-enteada-mas-morreu-afogado-na-cachoeira" target="_blank" rel="noopener noreferrer external">
+  <a class="card-link" href="/noticia/59997-saae-suspende-atendimento-administrativo-nos-dias-31-de-dezembro-e-1o-de-janeiro" target="_blank" rel="noopener noreferrer external">
     <div class="card-thumb">
-      <img src="https://portaldomediopiracicaba.com.br/wp-content/uploads/2026/12/IMG-20261230-WA1114.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
+      <img src="https://cdn.defatoonline.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-20-at-17.21.50-1.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer">
     </div>
-    <div class="card-body">
-      <h2 class="card-title">Tragédia: padrasto salva a enteada, mas morreu afogado na cachoeira</h2>
-      <p class="card-snippet">Senador Firmino, cidade situada na região da Zona da Mata no estado das Minas Gerais. Paulo José de Souza Junior, O post Tragédia: padrasto salva a enteada, mas morreu afogado na cachoeira apareceu…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Portal do Médio Piracicaba</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:41:19+00:00">
-          30/12/2026 23:41
-        </time>
-      </div>
-    </div>
+    <h3 class="card-title">Saae suspende atendimento administrativo nos dias 31 de dezembro e 1º de janeiro</h3>
+    <p class="card-snippet">O Serviço Autônomo de Água e Esgoto ( Saae ) de Itabira não terá atendimento administrativo nesta quarta-feira (31) e quinta-feira (1º), em razão do recesso de fim de ano. [links] Durante o período…</p>
   </a>
-  <a class="card-fonte-link" href="/fonte/portal-medio-piracicaba">Mais do Portal do Médio Piracicaba</a>
+  <div class="card-rodape">
+    <a class="card-fonte" href="/fonte/de-fato-online" title="Mais notícias do De Fato Online">De Fato Online</a>
+<time class="card-tempo" data-publicada="2026-12-30T22:00:49+00:00">30/12/2026 22:00</time>
+    <a class="card-tag" href="/todas?cidade=itabira">Itabira</a>
+    <a class="card-tag" href="/categoria/cidade">Cidade</a>
+  </div>
 </article>
 <article class="card">
-  <a class="card-link" href="/noticia/60015-acao-rapida-equipe-salva-bebe-de-tres-meses-engasgado" target="_blank" rel="noopener noreferrer external">
+  <a class="card-link" href="/noticia/59990-erg-engenharia-anuncia-novas-vagas-de-emprego-para-ouro-preto-congonhas-e-sao" target="_blank" rel="noopener noreferrer external">
     <div class="card-thumb">
-      <img src="https://atilalemos.com.br/wp-content/uploads/2026/12/ver-2026-12-30-023.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
+      <img src="https://itabiraonline.com.br/wp-content/uploads/2024/06/2024-06-20-09-26-14-e1718886564473.png" alt="" loading="lazy" referrerpolicy="no-referrer">
     </div>
-    <div class="card-body">
-      <h2 class="card-title">Ação rápida; equipe salva bebê de três meses engasgado</h2>
-      <p class="card-snippet">Uma situação de desespero vivida por uma família na tarde desta quarta-feira (30) teve um desfecho positivo graças à rápida atuação da equipe do SAMU 192 – CISDESTE, da base descentralizada de Rio…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Atila Lemos</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:35:22+00:00">
-          30/12/2026 23:35
-        </time>
-      </div>
-    </div>
+    <h3 class="card-title">ERG Engenharia anuncia novas vagas de emprego para Ouro Preto, Congonhas e São Gonçalo do Rio Abaixo</h3>
+    <p class="card-snippet">A ERG Engenharia está com novas oportunidades de emprego abertas em Minas Gerais. Desta vez, a empresa busca profissionais para os cargos de Técnico em Segurança do Trabalho, com atuação nos…</p>
   </a>
-  <a class="card-fonte-link" href="/fonte/atila-lemos">Mais do Atila Lemos</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60016-homem-em-saida-temporaria-e-preso-por-trafico-de-drogas-em-ipatinga-pm-apreende" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://asnoticiasonline.com.br/wp-content/uploads/2026/12/2026-12-30-20-29-47.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">Homem em saída temporária é preso por tráfico de drogas em Ipatinga; PM apreende maconha</h2>
-      <p class="card-snippet">IPATINGA(MG)- Um homem de 32 anos foi preso pela Polícia Militar na tarde desta terça-feira, 29 de dezembro de 2026, suspeito de tráfico de drogas, no município de Ipatinga, no Vale do Aço. A prisão…</p>
-      <div class="card-meta">
-        <span class="card-fonte">AS Notícias Online</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:32:08+00:00">
-          30/12/2026 23:32
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/as-noticias-online">Mais do AS Notícias Online</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60013-lci-lca-e-outros-investimentos-passam-a-pagar-5-de-imposto-de-renda-a-partir-de" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://itabiraonline.com.br/wp-content/uploads/2026/05/economia_1609210412_0.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">LCI, LCA e outros investimentos passam a pagar 5% de Imposto de Renda a partir de janeiro de 2027</h2>
-      <p class="card-snippet">A partir desta sexta-feira (1º), os investidores que aplicarem em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa passarão a pagar 5%…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Itabira Online</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:20:52+00:00">
-          30/12/2026 23:20
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/itabira-online">Mais do Itabira Online</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60014-prf-lanca-operacao-ano-novo-na-br-381-com-fiscalizacao-do-transporte-de" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://itabiraonline.com.br/wp-content/uploads/2026/12/2026-12-30-20-03-10.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">PRF lança Operação Ano Novo na BR-381 com fiscalização do transporte de passageiros em Sabará</h2>
-      <p class="card-snippet">A Polícia Rodoviária Federal (PRF) realizou, nesta quarta-feira (30), um comando educativo de fiscalização do transporte coletivo de passageiros na BR-381, na altura do km 442, em Sabará, na Região…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Itabira Online</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:11:34+00:00">
-          30/12/2026 23:11
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/itabira-online">Mais do Itabira Online</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60012-kombi-tomba-e-socorrista-age-rapido-no-resgate" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://atilalemos.com.br/wp-content/uploads/2026/12/ver-2026-12-30-020.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">Kombi tomba e socorrista age rápido no resgate</h2>
-      <p class="card-snippet">Socorrista Flávio age rápido e tem papel fundamental no resgate de vítima presa em Kombi após acidente em Santa Bárbara/MG. Um grave acidente de trânsito foi registrado há pouco na Rua João Mota…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Atila Lemos</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:10:27+00:00">
-          30/12/2026 23:10
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/atila-lemos">Mais do Atila Lemos</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60008-der-mg-abre-concurso-publico-com-155-vagas-para-niveis-medio-e-superior" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://itabiranet.com.br/wp-content/uploads/2026/12/news_b001b497ae8a468dfd92b3b90648d544-mgc-418-8-miguel-sena--scaled.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">DER-MG abre concurso público com 155 vagas para níveis médio e superior</h2>
-      <p class="card-snippet">Oportunidades são para a capital e unidades regionais em Minas Gerais, com remunerações e benefícios; inscrições abrem em março de 2027. O post DER-MG abre concurso público com 155 vagas para níveis…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Itabira.NET</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:04:27+00:00">
-          30/12/2026 23:04
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/itabira-net">Mais do Itabira.NET</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60006-vagas-em-belo-horizonte-mg" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://atilalemos.com.br/wp-content/uploads/2026/12/ver-2026-12-30-015.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">VAGAS em Belo Horizonte /MG</h2>
-      <p class="card-snippet">OPORTUNIDADE DE EMPREGO EM BELO HORIZONTE! A Cia Coordenadas está com vagas abertas para a unidade Ana Lúcia! São oportunidades para diferentes áreas, com ou sem experiência, além de benefícios para…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Atila Lemos</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:04:14+00:00">
-          30/12/2026 23:04
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/atila-lemos">Mais do Atila Lemos</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60011-mulher-e-presa-apos-inventar-doenca-e-morte-de-filha-para-extorquir-dinheiro-de" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://asnoticiasonline.com.br/wp-content/uploads/2026/12/DSC00715.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">Mulher é presa após inventar doença e morte de filha para extorquir dinheiro de vítima em Ipatinga</h2>
-      <p class="card-snippet">IPATINGA(MG)- Uma mulher de 39 anos foi presa pela Polícia Militar na manhã desta terça-feira, 29 de dezembro de 2026, após uma ocorrência de ameaça no bairro Vila Celeste, em Ipatinga, no Vale do…</p>
-      <div class="card-meta">
-        <span class="card-fonte">AS Notícias Online</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:02:33+00:00">
-          30/12/2026 23:02
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/as-noticias-online">Mais do AS Notícias Online</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60009-prf-intensifica-fiscalizacao-em-rodovias-federais-durante-o-reveillon" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://itabiranet.com.br/wp-content/uploads/2026/12/e1be976d-9fc6-4526-85bb-61d906611a13_0-2.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">PRF intensifica fiscalização em rodovias federais durante o Réveillon</h2>
-      <p class="card-snippet">Operação Ano Novo busca coibir embriaguez ao volante, ultrapassagens indevidas e excesso de velocidade até o próximo domingo. O post PRF intensifica fiscalização em rodovias federais durante o…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Itabira.NET</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:02:07+00:00">
-          30/12/2026 23:02
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/itabira-net">Mais do Itabira.NET</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60010-retratos-de-mateus-simoes-e-christiana-renault-sao-incluidos-no-palacio-da" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://itabiranet.com.br/wp-content/uploads/2026/12/news_617816b737c7c56ac379836fe0a7be8a-gill0513.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">Retratos de Mateus Simões e Christiana Renault são incluídos no Palácio da Liberdade</h2>
-      <p class="card-snippet">Imagens passam a integrar as galerias históricas de governantes e primeiras-damas de Minas Gerais; mandato da atual gestão se encerra em janeiro. O post Retratos de Mateus Simões e Christiana…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Itabira.NET</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:01:09+00:00">
-          30/12/2026 23:01
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/itabira-net">Mais do Itabira.NET</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60005-inmet-mantem-alerta-de-grande-perigo-para-onda-de-calor-ate-2-de-janeiro" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://cdn.defatoonline.com.br/wp-content/uploads/2023/02/sol-calor.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">Inmet mantém alerta de grande perigo para onda de calor até 2 de janeiro</h2>
-      <p class="card-snippet">O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso vermelho, que indica grande perigo, para a onda de calor que atinge as regiões Centro-Oeste, Sudeste e Nordeste. O alerta está em vigor…</p>
-      <div class="card-meta">
-        <span class="card-fonte">De Fato Online</span>
-        <time class="card-tempo" data-publicada="2026-12-30T23:00:14+00:00">
-          30/12/2026 23:00
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/de-fato-online">Mais do De Fato Online</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60003-governo-federal-divulga-calendario-de-feriados-e-pontos-facultativos-de-2027" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://itabiraonline.com.br/wp-content/uploads/2024/12/calendario_1735568743323-e1735653044787.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">Governo federal divulga calendário de feriados e pontos facultativos de 2027; confira as datas</h2>
-      <p class="card-snippet">O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) publicou, nesta terça-feira (29), o calendário de feriados nacionais e pontos facultativos previstos para 2027. A lista foi divulgada…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Itabira Online</span>
-        <time class="card-tempo" data-publicada="2026-12-30T22:52:00+00:00">
-          30/12/2026 22:52
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/itabira-online">Mais do Itabira Online</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60002-manutencao-preventiva-programada-pela-vale-e-adiada-para-a-proxima-segunda" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://asnoticiasonline.com.br/wp-content/uploads/2026/12/ETA-Areao-2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">Manutenção preventiva programada pela Vale é adiada para a próxima segunda-feira (4/01)</h2>
-      <p class="card-snippet">A parada será realizada no Sistema de Água Areão, e, durante a intervenção haverá redução de vazão no Anel Hidráulico Chacrinha O Serviço Autônomo de Água e Esgoto (Saae) de Itabira informa que a…</p>
-      <div class="card-meta">
-        <span class="card-fonte">AS Notícias Online</span>
-        <time class="card-tempo" data-publicada="2026-12-30T22:45:52+00:00">
-          30/12/2026 22:45
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/as-noticias-online">Mais do AS Notícias Online</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/60004-operacao-cessar-fogo-prende-cinco-homens-e-apreende-armas-drogas-e-dinheiro-no" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://i0.wp.com/itabiraonline.com.br/wp-content/uploads/2026/12/pcmg_operacao_30.121.jpg?resize=788%2C621&amp;ssl=1" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">Operação Cessar-Fogo prende cinco homens e apreende armas, drogas e dinheiro no Vale do Rio Doce</h2>
-      <p class="card-snippet">Uma operação conjunta das polícias Civil e Militar de Minas Gerais resultou na prisão de cinco homens, com idades entre 18 e 40 anos, e na apreensão de armas, munições, drogas e dinheiro, nesta…</p>
-      <div class="card-meta">
-        <span class="card-fonte">Itabira Online</span>
-        <time class="card-tempo" data-publicada="2026-12-30T22:37:34+00:00">
-          30/12/2026 22:37
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/itabira-online">Mais do Itabira Online</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/59999-camara-de-sao-goncalo-do-rio-abaixo-elege-mesa-diretora-de-2027-e-2028-nesta" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://tribunaitabira.com.br/wp-content/uploads/2026/12/camara-de-sao-goncalo-do-rio-abaixo-elege-mesa-diretora-de-2027-e-2028-nesta-quinta-tribuna-itabira-100x100.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">Câmara de São Gonçalo do Rio Abaixo elege Mesa Diretora de 2027 e 2028 nesta quinta</h2>
-      <p class="card-snippet">A Câmara de São Gonçalo do Rio Abaixo elege a Mesa Diretora de 2027/2028 nesta quinta-feira (31), às 9h30. Moradores podem acompanhar ao vivo.</p>
-      <div class="card-meta">
-        <span class="card-fonte">Tribuna de Itabira</span>
-        <time class="card-tempo" data-publicada="2026-12-30T22:15:16+00:00">
-          30/12/2026 22:15
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/tribuna-itabira">Mais do Tribuna de Itabira</a>
-</article>
-<article class="card">
-  <a class="card-link" href="/noticia/59996-homem-e-morto-a-tiros-dentro-de-barbearia-em-ribeirao-das-neves" target="_blank" rel="noopener noreferrer external">
-    <div class="card-thumb">
-      <img src="https://cdn.defatoonline.com.br/wp-content/uploads/2024/04/pcmg_depatri_site.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').remove();">
-    </div>
-    <div class="card-body">
-      <h2 class="card-title">Homem é morto a tiros dentro de barbearia em Ribeirão das Neves</h2>
-      <p class="card-snippet">Um homem de 32 anos foi morto a tiros dentro de uma barbearia no bairro Jardim Alvorada, em Ribeirão das Neves, na Região Metropolitana de Belo Horizonte, na tarde desta quarta-feira (30). O crime é…</p>
-      <div class="card-meta">
-        <span class="card-fonte">De Fato Online</span>
-        <time class="card-tempo" data-publicada="2026-12-30T22:10:15+00:00">
-          30/12/2026 22:10
-        </time>
-      </div>
-    </div>
-  </a>
-  <a class="card-fonte-link" href="/fonte/de-fato-online">Mais do De Fato Online</a>
+  <div class="card-rodape">
+    <a class="card-fonte" href="/fonte/itabira-online" title="Mais notícias do Itabira Online">Itabira Online</a>
+<time class="card-tempo" data-publicada="2026-12-30T21:38:16+00:00">30/12/2026 21:38</time>
+    <a class="card-tag" href="/categoria/servicos">Serviços</a>
+  </div>
 </article>
   </section>
-<nav class="pagination" aria-label="Paginação">
-    <span class="page-btn active" aria-current="page">1</span>
-    <a class="page-btn" href="/?page=2">2</a>
-    <a class="page-btn" href="/?page=3">3</a>
-    <a class="page-btn" href="/?page=4">4</a>
-    <a class="page-btn" href="/?page=5">5</a>
-    <a class="page-btn" href="/?page=6">6</a>
-  <span class="page-ellipsis" aria-hidden="true">…</span>
-  <a class="page-btn page-btn-nav" href="/?page=2" rel="next">Próxima ›</a>
-</nav>
-<script src="/js/tempo-relativo.js?aebc3a512f09"></script>
+<aside class="lateral" aria-label="Agenda e vagas">
+  <section class="card painel-lateral">
+    <h2 class="titulo-secao">Vagas abertas</h2>
+    <ul>
+      <li><b>Belo Horizonte</b><a href="/noticia/60006-vagas-em-belo-horizonte-mg" target="_blank" rel="noopener noreferrer external">Cia Coordenadas</a><small>Motorista urbano, Manobrista, Serviços gerais (diurno e noturno) e mais 2</small></li>
+      <li><b>Ouro Preto, Congonhas e mais 1</b><a href="/noticia/59990-erg-engenharia-anuncia-novas-vagas-de-emprego-para-ouro-preto-congonhas-e-sao" target="_blank" rel="noopener noreferrer external">ERG Engenharia</a><small>Técnico em Segurança do Trabalho, Coordenador Técnico</small></li>
+      <li><b>Conceição do Mato Dentro</b><a href="/noticia/59991-irricom-abre-vagas-para-montador-e-encarregado-de-andaimes-soldador-e" target="_blank" rel="noopener noreferrer external">Irricom</a><small>Montador de Andaimes, Encarregado de Andaimes, Soldador (Eletrodo) e mais 1</small></li>
+      <li><b>Ouro Preto</b><a href="/noticia/59992-npe-group-abre-vagas-para-mecanico-e-eletricista-de-manutencao-em-ouro-preto" target="_blank" rel="noopener noreferrer external">NPE Group</a><small>Mecânico de Manutenção, Eletricista de Manutenção</small></li>
+      <li><b>Ouro Preto</b><a href="/noticia/59993-hexagono-abre-vaga-para-analista-de-qualidade-em-ouro-preto-oportunidade-e" target="_blank" rel="noopener noreferrer external">Hexágono</a><small>Analista de Qualidade</small></li>
+    </ul>
+    <a class="ver-tudo" href="/vagas">Ver todas as vagas</a>
+  </section>
+</aside>
+</div>
+<a class="btn-primary botao-todas" href="/todas">Ver todas as notícias</a>
 </main>
 <footer class="app-footer">
   <div class="footer-inner">
@@ -567,6 +327,7 @@
     </small>
     <small>
       <a href="/sobre">Sobre</a> ·
+      <a href="/sugestoes">Sugerir portal</a> ·
       <a href="/politica-de-remocao">Política de Remoção</a> ·
       <a href="/contato">Contato</a>
     </small>
@@ -582,6 +343,8 @@
   </div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="/js/theme.js?aebc3a512f09" defer></script>
+<script src="/js/theme.js?726ca644c7cd" defer></script>
+<script src="/js/tempo-relativo.js?726ca644c7cd" defer></script>
+<script src="/js/site.js?726ca644c7cd" defer></script>
 </body>
 </html>
