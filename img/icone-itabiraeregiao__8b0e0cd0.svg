@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Itabira e Região">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/>
+  </linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <path fill="#fff" d="M32 7C19.6 7 10 16.2 10 28c0 14.5 22 30.5 22 30.500S54 42.5 54 28C54 16.2 44.4 7 32 7z"/>
+  <path fill="#4338ca" d="M20 18h24v7H20zM20 29h24v4.500H20zM20 37h15v4.500H20z"/>
+</svg>
